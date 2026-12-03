@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#d8402f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="發音教練">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>發音教練</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">/æ/</span><b>發音教練</b></div>
+  <button class="ghost" id="installBtn" hidden>安裝到手機</button>
+</header>
+
+<main>
+  <!-- 練習 -->
+  <section class="view" id="v-practice">
+    <div class="filters">
+      <select id="catSel" aria-label="單字分類"></select>
+      <input id="search" type="search" placeholder="搜尋單字或中文" autocomplete="off">
+    </div>
+    <div class="phfilter" id="phFilter" hidden></div>
+
+    <article class="card" id="wordCard">
+      <div class="counter" id="counter"></div>
+      <h1 class="word" id="word">—</h1>
+      <div class="ipa" id="ipa"></div>
+      <div class="zh" id="zh"></div>
+      <div class="chips" id="phChips" aria-label="這個字的音"></div>
+      <div class="listen">
+        <button class="pill" id="playN">▶ 標準語速</button>
+        <button class="pill" id="playS">▶ 慢速</button>
+      </div>
+      <button class="mic" id="mic" aria-label="按下開始唸">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span id="micLabel">按一下，唸出這個字</span>
+      </button>
+      <div class="nav">
+        <button class="ghost" id="prev">‹ 上一個</button>
+        <button class="ghost" id="rand">隨機</button>
+        <button class="ghost" id="next">下一個 ›</button>
+      </div>
+    </article>
+
+    <article class="result" id="result" hidden></article>
+    <p class="note" id="srNote"></p>
+  </section>
+
+  <!-- 發音指南 -->
+  <section class="view" id="v-guide" hidden>
+    <h2>母音舌位圖</h2>
+    <p class="sub">點圖上的音標看詳細說明。左邊是舌頭在前、右邊在後；上面是舌頭高（嘴巴小）、下面是舌頭低（嘴巴大）。</p>
+    <div class="fig" id="vowelFig"><svg id="vowelSvg" role="img" aria-label="母音舌位圖"></svg></div>
+    <div id="guideGroups"></div>
+  </section>
+
+  <!-- 對比練習 -->
+  <section class="view" id="v-pairs" hidden>
+    <h2>易混淆音對比</h2>
+    <p class="sub">台灣人最常搞混的音。兩個字分別聽、分別唸，App 會告訴你被聽成哪一個。</p>
+    <div id="pairList"></div>
+  </section>
+
+  <!-- 紀錄 -->
+  <section class="view" id="v-stats" hidden>
+    <h2>學習紀錄</h2>
+    <div id="statsBody"></div>
+  </section>
+</main>
+
+<nav class="tabs">
+  <button data-v="practice" class="on"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg>練習</button>
+  <button data-v="guide"><svg viewBox="0 0 24 24"><path d="M4 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/></svg>發音指南</button>
+  <button data-v="pairs"><svg viewBox="0 0 24 24"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg>對比練習</button>
+  <button data-v="stats"><svg viewBox="0 0 24 24"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>紀錄</button>
+</nav>
+
+<div class="sheet-bg" id="sheetBg" hidden></div>
+<aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div id="sheetBody"></div></aside>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
