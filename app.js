@@ -14,10 +14,14 @@ function tok(ipa){
   while(i < ipa.length){ const m = SYMS.find(s => ipa.startsWith(s, i)); if(m){ out.push(m); i += m.length; } else i++; }
   return out;
 }
-const WORDS = WORD_DATA.map(([w,ipa,zh,cat]) => ({w, ipa, zh, cat, ph: tok(ipa)}));
+const WORDS = [];
+{ const seen = new Map();
+  WORD_DATA.forEach(([w,ipa,zh,cat]) => { const k = w.toLowerCase();
+    if(seen.has(k)){ const x = seen.get(k); if(!x.cats.includes(cat)) x.cats.push(cat); return; }
+    const x = {w, ipa, zh, cat, cats:[cat], ph: tok(ipa)}; seen.set(k, x); WORDS.push(x); }); }
 const DICT = new Map(WORDS.map(x => [x.w.toLowerCase(), x]));
 const HARD = new Set(['θ','ð','v','r','l','æ','ɪ','ʊ','ŋ','z','ʃ','ɝ','ɚ','oʊ','eɪ','ʒ']);
-const CATS = ['全部','需要複習','基本字','日常','人物','數字時間','食物','動作','形容詞','工作學習','旅遊','對比'];
+const CATS = ['全部','需要複習','國中必背','高中必背','基本字','日常','人物','身體','動物','顏色','家居','衣物','食物','數字時間','天氣自然','交通','旅遊','情緒','動作','形容詞','工作學習','對比'];
 
 /* ---------- 工具 ---------- */
 function lev(a, b){
@@ -178,7 +182,7 @@ function buildList(){
     if(q) return x.w.toLowerCase().includes(q) || x.zh.includes(q);
     if(st.ph) return x.ph.includes(st.ph);
     if(st.cat === '需要複習'){ const s = stats.words[x.w]; return s && s.best < 75; }
-    return st.cat === '全部' || x.cat === st.cat;
+    return st.cat === '全部' || x.cats.includes(st.cat);
   });
   if(st.idx >= list.length) st.idx = 0;
 }
