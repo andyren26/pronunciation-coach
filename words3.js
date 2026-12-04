@@ -34,34 +34,3 @@ WORD_DATA.push(
  ['useful','ˈjusfəl','有用的','國中必背'],['village','ˈvɪlɪdʒ','村莊','國中必背'],['weight','weɪt','重量','國中必背'],['wonder','ˈwʌndɚ','想知道','國中必背'],
  ['worry','ˈwɝi','擔心','國中必背'],['zero','ˈzɪroʊ','零','國中必背']
 );
-/* 高中必背（參考大考中心 7000 單字第 3～5 級常考字） */
-WORD_DATA.push(
- ['ability','əˈbɪləti','能力','高中必背'],['absence','ˈæbsəns','缺席','高中必背'],['academic','ækəˈdɛmɪk','學術的','高中必背'],['accent','ˈæksɛnt','口音','高中必背'],
- ['accident','ˈæksədənt','意外','高中必背'],['accomplish','əˈkɑmplɪʃ','完成','高中必背'],['accurate','ˈækjərət','精確的','高中必背'],['achieve','əˈtʃiv','達成','高中必背'],
- ['adapt','əˈdæpt','適應','高中必背'],['admire','ədˈmaɪɚ','欽佩','高中必背'],['advantage','ədˈvæntɪdʒ','優勢','高中必背'],['adventure','ədˈvɛntʃɚ','冒險','高中必背'],
- ['affect','əˈfɛkt','影響','高中必背'],['afford','əˈfɔrd','負擔得起','高中必背'],['ancient','ˈeɪnʃənt','古代的','高中必背'],['announce','əˈnaʊns','宣布','高中必背'],
- ['anxious','ˈæŋkʃəs','焦慮的','高中必背'],['appreciate','əˈpriʃieɪt','感激','高中必背'],['approach','əˈproʊtʃ','接近；方法','高中必背'],['appropriate','əˈproʊpriət','適當的','高中必背'],
- ['arrange','əˈreɪndʒ','安排','高中必背'],['atmosphere','ˈætməsfɪr','氣氛','高中必背'],['attempt','əˈtɛmpt','嘗試','高中必背'],['attitude','ˈætɪtud','態度','高中必背'],
- ['attract','əˈtrækt','吸引','高中必背'],['audience','ˈɔdiəns','觀眾','高中必背'],['average','ˈævərɪdʒ','平均','高中必背'],['avoid','əˈvɔɪd','避免','高中必背'],
- ['aware','əˈwɛr','察覺的','高中必背'],['behavior','bɪˈheɪvjɚ','行為','高中必背'],['benefit','ˈbɛnəfɪt','好處','高中必背'],['budget','ˈbʌdʒɪt','預算','高中必背'],
- ['career','kəˈrɪr','職業生涯','高中必背'],['celebrate','ˈsɛləbreɪt','慶祝','高中必背'],['challenge','ˈtʃælɪndʒ','挑戰','高中必背'],['character','ˈkærɪktɚ','性格','高中必背'],
- ['climate','ˈklaɪmət','氣候','高中必背'],['colleague','ˈkɑlig','同事','高中必背'],['communicate','kəˈmjunɪkeɪt','溝通','高中必背'],['community','kəˈmjunəti','社區','高中必背'],
- ['compare','kəmˈpɛr','比較','高中必背'],['compete','kəmˈpit','競爭','高中必背'],['complain','kəmˈpleɪn','抱怨','高中必背'],['concentrate','ˈkɑnsəntreɪt','專心','高中必背'],
- ['confidence','ˈkɑnfɪdəns','信心','高中必背'],['consider','kənˈsɪdɚ','考慮','高中必背'],['contribute','kənˈtrɪbjut','貢獻','高中必背'],['convenient','kənˈvinjənt','方便的','高中必背'],
- ['convince','kənˈvɪns','說服','高中必背'],['curious','ˈkjʊriəs','好奇的','高中必背'],['debate','dɪˈbeɪt','辯論','高中必背'],['decade','ˈdɛkeɪd','十年','高中必背'],
- ['decrease','dɪˈkris','減少','高中必背'],['depend','dɪˈpɛnd','依賴','高中必背'],['describe','dɪˈskraɪb','描述','高中必背'],['deserve','dɪˈzɝv','值得','高中必背'],
- ['determine','dɪˈtɝmɪn','決定','高中必背'],['develop','dɪˈvɛləp','發展','高中必背'],['disappoint','dɪsəˈpɔɪnt','使失望','高中必背'],['discover','dɪˈskʌvɚ','發現','高中必背'],
- ['environment','ɪnˈvaɪrənmənt','環境','高中必背'],['especially','ɪˈspɛʃəli','尤其','高中必背'],['essential','ɪˈsɛnʃəl','必要的','高中必背'],['evidence','ˈɛvədəns','證據','高中必背'],
- ['exaggerate','ɪgˈzædʒəreɪt','誇大','高中必背'],['familiar','fəˈmɪljɚ','熟悉的','高中必背'],['flexible','ˈflɛksəbəl','有彈性的','高中必背'],['frequent','ˈfrikwənt','頻繁的','高中必背'],
- ['generous','ˈdʒɛnərəs','慷慨的','高中必背'],['gradually','ˈgrædʒuəli','逐漸地','高中必背'],['identify','aɪˈdɛntɪfaɪ','辨識','高中必背'],['ignore','ɪgˈnɔr','忽視','高中必背'],
- ['imagine','ɪˈmædʒɪn','想像','高中必背'],['independent','ɪndɪˈpɛndənt','獨立的','高中必背'],['individual','ɪndɪˈvɪdʒuəl','個人','高中必背'],['influence','ˈɪnfluəns','影響','高中必背'],
- ['involve','ɪnˈvɑlv','牽涉','高中必背'],['maintain','meɪnˈteɪn','維持','高中必背'],['mention','ˈmɛnʃən','提到','高中必背'],['method','ˈmɛθəd','方法','高中必背'],
- ['obvious','ˈɑbviəs','明顯的','高中必背'],['occasion','əˈkeɪʒən','場合','高中必背'],['opinion','əˈpɪnjən','意見','高中必背'],['particular','pɚˈtɪkjəlɚ','特定的','高中必背'],
- ['patient','ˈpeɪʃənt','有耐心的；病人','高中必背'],['persuade','pɚˈsweɪd','說服','高中必背'],['physical','ˈfɪzɪkəl','身體的','高中必背'],['pollution','pəˈluʃən','污染','高中必背'],
- ['potential','pəˈtɛnʃəl','潛力','高中必背'],['previous','ˈpriviəs','先前的','高中必背'],['purchase','ˈpɝtʃəs','購買','高中必背'],['recognize','ˈrɛkəgnaɪz','認出','高中必背'],
- ['recommend','rɛkəˈmɛnd','推薦','高中必背'],['reduce','rɪˈdus','減少','高中必背'],['relationship','rɪˈleɪʃənʃɪp','關係','高中必背'],['require','rɪˈkwaɪɚ','需要','高中必背'],
- ['responsible','rɪˈspɑnsəbəl','負責的','高中必背'],['significant','sɪgˈnɪfɪkənt','重大的','高中必背'],['solution','səˈluʃən','解決方法','高中必背'],['strategy','ˈstrætədʒi','策略','高中必背'],
- ['suggest','səgˈdʒɛst','建議','高中必背'],['technology','tɛkˈnɑlədʒi','科技','高中必背'],['temperature','ˈtɛmprətʃɚ','溫度','高中必背'],['theory','ˈθiəri','理論','高中必背'],
- ['tradition','trəˈdɪʃən','傳統','高中必背'],['variety','vəˈraɪəti','多樣','高中必背'],['vehicle','ˈviɪkəl','車輛','高中必背'],['volunteer','vɑlənˈtɪr','志工','高中必背'],
- ['wisdom','ˈwɪzdəm','智慧','高中必背'],['thorough','ˈθɝoʊ','徹底的','高中必背'],['rhythm','ˈrɪðəm','節奏','高中必背'],['therefore','ˈðɛrfɔr','因此','高中必背']
-);
